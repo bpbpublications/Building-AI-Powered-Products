@@ -1,0 +1,13 @@
+{
+  "cases": [
+    {
+      "id": "total-liabilities-fy2024",
+      "question": "What were the total liabilities reported by the company?",
+      "retrieved_contexts": [
+        "The company's total liabilities for FY2024 were ₹80,000 crores."
+      ],
+      "generated_answer": "The company reported total liabilities of ₹80,000 crores during FY2024.",
+      "reference": "The company reported total liabilities of ₹80,000 crores during FY2024."
+    }
+  ]
+}

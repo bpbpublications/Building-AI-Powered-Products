@@ -1,0 +1,19 @@
+{
+  "framework": "ragas",
+  "generated_at": "2026-08-25T06:03:10.257489+00:00",
+  "models": {
+    "llm": "groq/openai/gpt-oss-20b"
+  },
+  "case_count": 1,
+  "average_score": 0.99999999995,
+  "results": [
+    {
+      "id": "total-liabilities-fy2024",
+      "scores": {
+        "context_precision": 0.9999999999,
+        "faithfulness": 1.0
+      },
+      "average_score": 0.99999999995
+    }
+  ]
+}

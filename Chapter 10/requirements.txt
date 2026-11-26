@@ -1,0 +1,8 @@
+python-dotenv>=1.2.0,<2.0
+ipython>=8.0.0,<10.0.0
+ipykernel>=6.29.0
+jupyter>=1.0.0
+langchain>=1.2.10,<2.0
+langchain-groq>=1.1.2,<2.0
+langgraph>=1.0.10,<2.0
+typing-extensions>=4.12.0
